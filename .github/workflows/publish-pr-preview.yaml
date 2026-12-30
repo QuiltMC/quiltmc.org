@@ -39,4 +39,5 @@ jobs:
     with:
       branch: preview-${{ needs.get-pr-number.outputs.pr-number }}
       run-id: ${{ github.event.workflow_run.id }}
+      untrusted: true
     secrets: inherit
